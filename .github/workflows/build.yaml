@@ -40,6 +40,18 @@ jobs:
   coverage:
     name: Coverage
     runs-on: ubuntu-latest
+    # Each pull request in a stack runs this workflow, so one push near the bottom of a stack
+    # re-runs it once per pull request above. This job is expensive, so it runs only where its
+    # verdict decides something: outside a stack (`stack` is null on a push and on an unstacked
+    # pull request), on the lowest unmerged pull request, which merges next, and on the top one,
+    # which carries the whole change. Every cheap correctness gate still runs everywhere.
+    #
+    # Safe only because a stack merges bottom-up: each pull request becomes the lowest before it
+    # can merge, and landing the one below rebases it, a push that runs this job again.
+    if: >-
+      github.event.pull_request.stack == null
+      || github.event.pull_request.stack.base.ref == github.event.pull_request.base.ref
+      || github.event.pull_request.stack.position == github.event.pull_request.stack.size
     timeout-minutes: 30
     permissions:
       contents: read # Required to checkout the code
@@ -201,6 +213,11 @@ jobs:
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 30
     needs: check
+    # Stack tier: same condition and reason as `coverage`.
+    if: >-
+      github.event.pull_request.stack == null
+      || github.event.pull_request.stack.base.ref == github.event.pull_request.base.ref
+      || github.event.pull_request.stack.position == github.event.pull_request.stack.size
     strategy:
       fail-fast: false
       matrix:
@@ -359,7 +376,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     needs: docker-build-test
-    if: always() && github.event_name == 'pull_request'
+    # Stack tier: same condition and reason as `coverage`.
+    if: >-
+      always() && github.event_name == 'pull_request'
+      && (github.event.pull_request.stack == null
+      || github.event.pull_request.stack.base.ref == github.event.pull_request.base.ref
+      || github.event.pull_request.stack.position == github.event.pull_request.stack.size)
     permissions:
       contents: read # Required by the summary action
       pull-requests: write # Required to comment on PRs with image size
