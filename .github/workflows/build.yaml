@@ -63,7 +63,7 @@ jobs:
           egress-policy: audit
 
       - name: Run Coverage
-        uses: TimSchoenle/actions/actions/rust/coverage-codecov@cd3324e1dab3231c14d0f6d40fff4036ec63aca2 # tag=actions-rust-coverage-codecov-v2.1.3
+        uses: TimSchoenle/actions/actions/rust/coverage-codecov@0103074813f9108bc51142caa830d66809db4c06 # tag=actions-rust-coverage-codecov-v2.1.4
         with:
           flags: rust
 
@@ -80,7 +80,7 @@ jobs:
           egress-policy: audit
 
       - name: Run Test
-        uses: TimSchoenle/actions/actions/rust/test@cd3324e1dab3231c14d0f6d40fff4036ec63aca2 # tag=actions-rust-test-v2.0.3
+        uses: TimSchoenle/actions/actions/rust/test@0103074813f9108bc51142caa830d66809db4c06 # tag=actions-rust-test-v2.0.4
 
   clippy:
     name: Clippy

@@ -218,7 +218,7 @@ jobs:
       # action installs none of its own. It does put its own cosign on PATH, which is why it runs before
       # the job's cosign install: that one is added to PATH last and stays the cosign every signature uses.
       - name: Install terrace-contract
-        uses: TimSchoenle/actions/actions/terrace/setup@cd3324e1dab3231c14d0f6d40fff4036ec63aca2 # tag=actions-terrace-setup-v4.0.5
+        uses: TimSchoenle/actions/actions/terrace/setup@0103074813f9108bc51142caa830d66809db4c06 # tag=actions-terrace-setup-v4.0.6
         with:
           # renovate: datasource=github-releases depName=TimSchoenle/terrace-config extractVersion=^terrace-contract-v(?<version>.+)$
           version: '0.14.3'
