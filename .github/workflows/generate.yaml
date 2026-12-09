@@ -13,8 +13,9 @@ name: Generate
 # No `paths` filter: the Generated Files check has to report on every pull request to be required.
 
 on:
+  # Every base branch, so a pull request stacked on another one gets its generated files and the
+  # Generate run the CodeRabbit review job waits for.
   pull_request:
-    branches: [ "master" ]
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
