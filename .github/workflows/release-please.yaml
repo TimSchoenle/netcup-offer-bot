@@ -218,7 +218,7 @@ jobs:
       # action installs none of its own. It does put its own cosign on PATH, which is why it runs before
       # the job's cosign install: that one is added to PATH last and stays the cosign every signature uses.
       - name: Install terrace-contract
-        uses: TimSchoenle/actions/actions/terrace/setup@0103074813f9108bc51142caa830d66809db4c06 # tag=actions-terrace-setup-v4.0.6
+        uses: TimSchoenle/actions/actions/terrace/setup@007ae8a761c2009c3489bad6ea20baf7df2c3906 # tag=actions-terrace-setup-v4.0.9
         with:
           # renovate: datasource=github-releases depName=TimSchoenle/terrace-config extractVersion=^terrace-contract-v(?<version>.+)$
           version: '0.15.0'
@@ -486,7 +486,7 @@ jobs:
         with:
           egress-policy: audit
 
-      - uses: TimSchoenle/actions/actions/helm/update-chart-version@cd3324e1dab3231c14d0f6d40fff4036ec63aca2 # tag=actions-helm-update-chart-version-v1.8.5
+      - uses: TimSchoenle/actions/actions/helm/update-chart-version@29c5a7ffacf228e45dd0320c9d83ce776fc08123 # tag=actions-helm-update-chart-version-v1.8.7
         with:
           app-id: ${{ secrets.RELEASE_BOT_APP_ID }}
           private-key: ${{ secrets.RELEASE_BOT_PRIVATE_KEY }}

@@ -106,7 +106,7 @@ jobs:
           egress-policy: audit
 
       - name: Run Coverage
-        uses: TimSchoenle/actions/actions/rust/coverage-codecov@1fbd338a154d7296a1bf5e18fbd226d6316dce95 # tag=actions-rust-coverage-codecov-v2.1.5
+        uses: TimSchoenle/actions/actions/rust/coverage-codecov@007ae8a761c2009c3489bad6ea20baf7df2c3906 # tag=actions-rust-coverage-codecov-v2.1.8
         with:
           flags: rust
 
@@ -125,7 +125,7 @@ jobs:
           egress-policy: audit
 
       - name: Run Test
-        uses: TimSchoenle/actions/actions/rust/test@1fbd338a154d7296a1bf5e18fbd226d6316dce95 # tag=actions-rust-test-v2.0.5
+        uses: TimSchoenle/actions/actions/rust/test@007ae8a761c2009c3489bad6ea20baf7df2c3906 # tag=actions-rust-test-v2.0.8
 
   clippy:
     name: Clippy
@@ -253,7 +253,7 @@ jobs:
       # `image` is empty, so the two checks needing one are skipped and this job stays the
       # cheap half.
       - name: Check the committed contract and the Dockerfile LABEL region
-        uses: TimSchoenle/actions/actions/rust/config-contract@cd3324e1dab3231c14d0f6d40fff4036ec63aca2 # tag=actions-rust-config-contract-v2.0.9
+        uses: TimSchoenle/actions/actions/rust/config-contract@007ae8a761c2009c3489bad6ea20baf7df2c3906 # tag=actions-rust-config-contract-v2.0.12
         with:
           example: config-contract
           features: config-schema
@@ -361,7 +361,7 @@ jobs:
 
       - name: Verify the image carries the contract labels
         id: contract
-        uses: TimSchoenle/actions/actions/rust/config-contract@cd3324e1dab3231c14d0f6d40fff4036ec63aca2 # tag=actions-rust-config-contract-v2.0.9
+        uses: TimSchoenle/actions/actions/rust/config-contract@007ae8a761c2009c3489bad6ea20baf7df2c3906 # tag=actions-rust-config-contract-v2.0.12
         with:
           example: config-contract
           features: config-schema
@@ -412,7 +412,7 @@ jobs:
       # stay under the category they were raised in rather than being orphaned by the derived
       # `trivy-linux-amd64`.
       - name: Check Docker image
-        uses: TimSchoenle/actions/actions/docker/image-check@cd3324e1dab3231c14d0f6d40fff4036ec63aca2 # tag=actions-docker-image-check-v1.1.20
+        uses: TimSchoenle/actions/actions/docker/image-check@29c5a7ffacf228e45dd0320c9d83ce776fc08123 # tag=actions-docker-image-check-v1.1.23
         with:
           image: netcup-offer-bot:test
           platform: ${{ matrix.platform }}
@@ -468,7 +468,7 @@ jobs:
           egress-policy: audit
 
       - name: Comment image sizes on PR
-        uses: TimSchoenle/actions/actions/docker/image-check-summary@cd3324e1dab3231c14d0f6d40fff4036ec63aca2 # tag=actions-docker-image-check-summary-v2.0.10
+        uses: TimSchoenle/actions/actions/docker/image-check-summary@29c5a7ffacf228e45dd0320c9d83ce776fc08123 # tag=actions-docker-image-check-summary-v2.0.13
 
   dependency-review:
     name: Dependency Review
