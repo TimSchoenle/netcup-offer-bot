@@ -106,7 +106,7 @@ jobs:
           egress-policy: audit
 
       - name: Run Coverage
-        uses: TimSchoenle/actions/actions/rust/coverage-codecov@007ae8a761c2009c3489bad6ea20baf7df2c3906 # tag=actions-rust-coverage-codecov-v2.1.8
+        uses: TimSchoenle/actions/actions/rust/coverage-codecov@4b317a52f9db0db863efd057354526598a0b59a0 # tag=actions-rust-coverage-codecov-v2.1.9
         with:
           flags: rust
 
@@ -125,7 +125,7 @@ jobs:
           egress-policy: audit
 
       - name: Run Test
-        uses: TimSchoenle/actions/actions/rust/test@007ae8a761c2009c3489bad6ea20baf7df2c3906 # tag=actions-rust-test-v2.0.8
+        uses: TimSchoenle/actions/actions/rust/test@4b317a52f9db0db863efd057354526598a0b59a0 # tag=actions-rust-test-v2.0.9
 
   clippy:
     name: Clippy
@@ -412,7 +412,7 @@ jobs:
       # stay under the category they were raised in rather than being orphaned by the derived
       # `trivy-linux-amd64`.
       - name: Check Docker image
-        uses: TimSchoenle/actions/actions/docker/image-check@29c5a7ffacf228e45dd0320c9d83ce776fc08123 # tag=actions-docker-image-check-v1.1.23
+        uses: TimSchoenle/actions/actions/docker/image-check@4b317a52f9db0db863efd057354526598a0b59a0 # tag=actions-docker-image-check-v1.1.24
         with:
           image: netcup-offer-bot:test
           platform: ${{ matrix.platform }}
@@ -468,7 +468,7 @@ jobs:
           egress-policy: audit
 
       - name: Comment image sizes on PR
-        uses: TimSchoenle/actions/actions/docker/image-check-summary@29c5a7ffacf228e45dd0320c9d83ce776fc08123 # tag=actions-docker-image-check-summary-v2.0.13
+        uses: TimSchoenle/actions/actions/docker/image-check-summary@4b317a52f9db0db863efd057354526598a0b59a0 # tag=actions-docker-image-check-summary-v2.0.14
 
   dependency-review:
     name: Dependency Review
