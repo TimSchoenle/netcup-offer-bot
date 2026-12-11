@@ -226,7 +226,7 @@ LABEL version=${version} \
 #
 # Pasted, never retyped, and never hand-edited: a `LABEL` key cannot be interpolated from
 # anything, so what makes these trustworthy is not how they were written but that CI compares the
-# built image's config blob against `contract.labels` from the same generator run — on every
+# built image's config blob against the document from the same generator run — on every
 # platform — before anything is attached to the digest or signed.
 
 # The markers are the crate's own and are what the drift check cuts on. A substring test over
