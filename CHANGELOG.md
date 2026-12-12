@@ -1,5 +1,16 @@
 # Changelog
 
+## [3.3.12](https://github.com/TimSchoenle/netcup-offer-bot/compare/v3.3.11...v3.3.12) (2026-12-12)
+
+
+### Dependencies
+
+* **deps:** update alpine docker tag to v3.25 ([#760](https://github.com/TimSchoenle/netcup-offer-bot/issues/760)) ([fa7449a](https://github.com/TimSchoenle/netcup-offer-bot/commit/fa7449a546a294205ec49eebf33d6da698034155))
+* **deps:** update getsentry/sentry-cli docker tag to v3.8.3 ([#763](https://github.com/TimSchoenle/netcup-offer-bot/issues/763)) ([552dc24](https://github.com/TimSchoenle/netcup-offer-bot/commit/552dc244bd622d9ea148bd001e85d70a219631b7))
+* **deps:** update getsentry/sentry-cli docker tag to v3.8.4 ([#770](https://github.com/TimSchoenle/netcup-offer-bot/issues/770)) ([47aae64](https://github.com/TimSchoenle/netcup-offer-bot/commit/47aae64628dc204b21772a3ed908c81d10ebc672))
+* **deps:** update rust crate serde to v1.0.230 ([#773](https://github.com/TimSchoenle/netcup-offer-bot/issues/773)) ([d668e06](https://github.com/TimSchoenle/netcup-offer-bot/commit/d668e06e91394f178aae3c126ad96b8fb690dc5d))
+* **deps:** update rust crate serde_json to v1.0.157 [security] ([#759](https://github.com/TimSchoenle/netcup-offer-bot/issues/759)) ([7d67dc8](https://github.com/TimSchoenle/netcup-offer-bot/commit/7d67dc80ee7493b0a5ecdcf7aa38107be476c8b9))
+
 ## [3.3.11](https://github.com/TimSchoenle/netcup-offer-bot/compare/v3.3.10...v3.3.11) (2026-12-02)
 
 
