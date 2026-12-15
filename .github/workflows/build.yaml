@@ -106,7 +106,7 @@ jobs:
           egress-policy: audit
 
       - name: Run Coverage
-        uses: TimSchoenle/actions/actions/rust/coverage-codecov@4b317a52f9db0db863efd057354526598a0b59a0 # tag=actions-rust-coverage-codecov-v2.1.9
+        uses: TimSchoenle/actions/actions/rust/coverage-codecov@96e7d418d3210ad152af9cb3af87884949ff3529 # tag=actions-rust-coverage-codecov-v2.1.10
         with:
           flags: rust
 
@@ -125,7 +125,7 @@ jobs:
           egress-policy: audit
 
       - name: Run Test
-        uses: TimSchoenle/actions/actions/rust/test@4b317a52f9db0db863efd057354526598a0b59a0 # tag=actions-rust-test-v2.0.9
+        uses: TimSchoenle/actions/actions/rust/test@96e7d418d3210ad152af9cb3af87884949ff3529 # tag=actions-rust-test-v2.0.10
 
   clippy:
     name: Clippy
@@ -253,7 +253,7 @@ jobs:
       # `image` is empty, so the two checks needing one are skipped and this job stays the
       # cheap half.
       - name: Check the committed contract and the Dockerfile LABEL region
-        uses: TimSchoenle/actions/actions/rust/config-contract@007ae8a761c2009c3489bad6ea20baf7df2c3906 # tag=actions-rust-config-contract-v2.0.12
+        uses: TimSchoenle/actions/actions/rust/config-contract@96e7d418d3210ad152af9cb3af87884949ff3529 # tag=actions-rust-config-contract-v2.0.13
         with:
           example: config-contract
           features: config-schema
@@ -361,7 +361,7 @@ jobs:
 
       - name: Verify the image carries the contract labels
         id: contract
-        uses: TimSchoenle/actions/actions/rust/config-contract@007ae8a761c2009c3489bad6ea20baf7df2c3906 # tag=actions-rust-config-contract-v2.0.12
+        uses: TimSchoenle/actions/actions/rust/config-contract@96e7d418d3210ad152af9cb3af87884949ff3529 # tag=actions-rust-config-contract-v2.0.13
         with:
           example: config-contract
           features: config-schema
