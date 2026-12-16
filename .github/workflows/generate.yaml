@@ -51,7 +51,7 @@ jobs:
 
       - name: Auto Format
         id: format
-        uses: TimSchoenle/actions/actions/rust/auto-format@29c5a7ffacf228e45dd0320c9d83ce776fc08123 # tag=actions-rust-auto-format-v2.0.9
+        uses: TimSchoenle/actions/actions/rust/auto-format@375e94a1206892a72abb6caa2c7cc6109cc2be28 # tag=actions-rust-auto-format-v2.0.10
         with:
           artifact_name: rust-auto-format
 
@@ -106,21 +106,21 @@ jobs:
       # for a reason absent from the diff.
       - name: Collect the README payload
         id: variables
-        uses: TimSchoenle/actions/actions/common/readme-variables@96e7d418d3210ad152af9cb3af87884949ff3529 # tag=actions-common-readme-variables-v2.1.13
+        uses: TimSchoenle/actions/actions/common/readme-variables@375e94a1206892a72abb6caa2c7cc6109cc2be28 # tag=actions-common-readme-variables-v2.1.14
         with:
           branch: ${{ github.event.repository.default_branch }}
           extra: ${{ steps.config.outputs.json }}
 
       # Written, not committed: the commit is generate-commit.yaml's, over every generated file at once.
       - name: Render the configuration page
-        uses: TimSchoenle/actions/actions/common/render-template@96e7d418d3210ad152af9cb3af87884949ff3529 # tag=actions-common-render-template-v3.0.13
+        uses: TimSchoenle/actions/actions/common/render-template@375e94a1206892a72abb6caa2c7cc6109cc2be28 # tag=actions-common-render-template-v3.0.14
         with:
           template: .github/templates/CONFIGURATION.md.hbs
           output: docs/CONFIGURATION.md
           variables: ${{ steps.variables.outputs.variables }}
 
       - name: Render the README
-        uses: TimSchoenle/actions/actions/common/render-template@96e7d418d3210ad152af9cb3af87884949ff3529 # tag=actions-common-render-template-v3.0.13
+        uses: TimSchoenle/actions/actions/common/render-template@375e94a1206892a72abb6caa2c7cc6109cc2be28 # tag=actions-common-render-template-v3.0.14
         with:
           template: .github/templates/README.md.hbs
           output: README.md
@@ -143,7 +143,7 @@ jobs:
       # touching anything outside it.
       - name: Create Patch
         id: patch
-        uses: TimSchoenle/actions/actions/common/create-patch@4407974a19e966be7066bb705d02e0c11d971fcc # tag=actions-common-create-patch-v2.1.5
+        uses: TimSchoenle/actions/actions/common/create-patch@375e94a1206892a72abb6caa2c7cc6109cc2be28 # tag=actions-common-create-patch-v2.1.6
         with:
           artifact_name: docs-render
           paths: README.md docs/CONFIGURATION.md docs/config.contract.json
@@ -170,6 +170,6 @@ jobs:
             *.blob.core.windows.net:443
 
       - name: Generated Files Verdict
-        uses: TimSchoenle/actions/actions/common/generated-files-verdict@29c5a7ffacf228e45dd0320c9d83ce776fc08123 # tag=actions-common-generated-files-verdict-v1.2.12
+        uses: TimSchoenle/actions/actions/common/generated-files-verdict@375e94a1206892a72abb6caa2c7cc6109cc2be28 # tag=actions-common-generated-files-verdict-v1.2.13
         with:
           needs: ${{ toJSON(needs) }}
