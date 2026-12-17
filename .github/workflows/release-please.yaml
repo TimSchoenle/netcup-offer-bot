@@ -274,7 +274,7 @@ jobs:
         uses: TimSchoenle/actions/actions/terrace/release-contract@375e94a1206892a72abb6caa2c7cc6109cc2be28 # tag=actions-terrace-release-contract-v1.1.3
         with:
           # renovate: datasource=github-releases depName=TimSchoenle/terrace-config extractVersion=^terrace-contract-v(?<version>.+)$
-          version: '0.15.0'
+          version: '0.15.1'
           contracts: /tmp/contracts
           images: docker.io/${{ env.DOCKER_REPO }}@${{ steps.manifest.outputs.digest }}
           release_tag: ${{ needs.release-please.outputs.tag_name }}
