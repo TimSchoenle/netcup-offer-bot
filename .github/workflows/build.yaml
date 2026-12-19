@@ -175,7 +175,7 @@ jobs:
       # Saved from `master` only, for the reason given at `Build Docker image`. A pull request
       # restores `master`'s entry and saved a ~300 MB one of its own that nothing read.
       - name: Install pinned toolchain
-        uses: actions-rust-lang/setup-rust-toolchain@a188e68d0fd2bd36ad51dccb2b07ba6e75105f30 # v2.0.1
+        uses: actions-rust-lang/setup-rust-toolchain@3f76200202540b8520e0c156f4476e06c333d410 # v2.0.2
         with:
           cache-save-if: ${{ github.event_name == 'push' }}
 
@@ -216,7 +216,7 @@ jobs:
 
       # Saved from `master` only, as in `doc`.
       - name: Install pinned toolchain
-        uses: actions-rust-lang/setup-rust-toolchain@a188e68d0fd2bd36ad51dccb2b07ba6e75105f30 # v2.0.1
+        uses: actions-rust-lang/setup-rust-toolchain@3f76200202540b8520e0c156f4476e06c333d410 # v2.0.2
         with:
           cache-save-if: ${{ github.event_name == 'push' }}
 
@@ -355,7 +355,7 @@ jobs:
       # cache-poisoning path jactionlint flags. Only the generator is compiled, so there is nearly
       # nothing to save.
       - name: Install pinned toolchain
-        uses: actions-rust-lang/setup-rust-toolchain@a188e68d0fd2bd36ad51dccb2b07ba6e75105f30 # v2.0.1
+        uses: actions-rust-lang/setup-rust-toolchain@3f76200202540b8520e0c156f4476e06c333d410 # v2.0.2
         with:
           cache: false
 
