@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.3.13](https://github.com/TimSchoenle/netcup-offer-bot/compare/v3.3.12...v3.3.13) (2026-12-19)
+
+
+### Dependencies
+
+* **deps:** update tokio-tracing monorepo ([#782](https://github.com/TimSchoenle/netcup-offer-bot/issues/782)) ([df5f02d](https://github.com/TimSchoenle/netcup-offer-bot/commit/df5f02d44f3a8c24ffc1ba5041f6de39af3b3f6f))
+
 ## [3.3.12](https://github.com/TimSchoenle/netcup-offer-bot/compare/v3.3.11...v3.3.12) (2026-12-15)
 
 
