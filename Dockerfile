@@ -187,7 +187,7 @@ RUN --mount=type=cache,target=/usr/local/cargo/registry,id=cargo-registry-contra
 FROM scratch AS contract-export
 COPY --from=contract-builder /out/ /
 
-FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS env
+FROM alpine:3.25@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e AS env
 ARG USER_ID
 
 # mailcap is used for content type (MIME type) detection
