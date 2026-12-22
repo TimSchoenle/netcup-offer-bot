@@ -53,7 +53,7 @@ FROM chef-${TARGETARCH} AS chef
 # release: a rate-limited call returns `null` and fails the build, and two builds of one commit
 # could ship different CLIs. The index is multi-platform, so BuildKit picks the binary for the
 # architecture being built.
-COPY --from=getsentry/sentry-cli:3.8.4@sha256:86669f74a31ff5286a05a3f8c8a6c843f0896018fc57bbed4d7889bb4bdd0156 \
+COPY --from=getsentry/sentry-cli:4.9.0@sha256:515b091acc4582709f6aefe649223b7fa9236e38a0999640adf543d9d22b53f0 \
     /bin/sentry-cli /usr/local/bin/sentry-cli
 
 # The upload in `builder` runs only when a token is supplied, which CI never does. Without this, a
