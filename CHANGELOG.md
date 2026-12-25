@@ -1,5 +1,19 @@
 # Changelog
 
+## [3.3.13](https://github.com/TimSchoenle/netcup-offer-bot/compare/v3.3.12...v3.3.13) (2026-12-25)
+
+
+### Dependencies
+
+* **deps:** lock file maintenance ([#787](https://github.com/TimSchoenle/netcup-offer-bot/issues/787)) ([b16d7dc](https://github.com/TimSchoenle/netcup-offer-bot/commit/b16d7dc797400b88aed6b5582f32391c45c11897))
+* **deps:** lock file maintenance ([#788](https://github.com/TimSchoenle/netcup-offer-bot/issues/788)) ([21e80fe](https://github.com/TimSchoenle/netcup-offer-bot/commit/21e80fe83a373846912e6dc00e741bbaeabcd83c))
+* **deps:** lock file maintenance ([#789](https://github.com/TimSchoenle/netcup-offer-bot/issues/789)) ([ae8c051](https://github.com/TimSchoenle/netcup-offer-bot/commit/ae8c05183dc7119beaa4c5591c04b35266372974))
+* **deps:** lock file maintenance ([#790](https://github.com/TimSchoenle/netcup-offer-bot/issues/790)) ([37a51fb](https://github.com/TimSchoenle/netcup-offer-bot/commit/37a51fbc294954325ab3dc1b43505e04db8556a6))
+* **deps:** lock file maintenance ([#791](https://github.com/TimSchoenle/netcup-offer-bot/issues/791)) ([171de1e](https://github.com/TimSchoenle/netcup-offer-bot/commit/171de1e37474b24407c841a06cdecd4e32c7516c))
+* **deps:** update alpine:3.25 docker digest to deacde4 ([#785](https://github.com/TimSchoenle/netcup-offer-bot/issues/785)) ([31fc192](https://github.com/TimSchoenle/netcup-offer-bot/commit/31fc192b2d16319cd8d230c665b655ad32c7bbc7))
+* **deps:** update getsentry/sentry-cli docker tag to v4 ([#761](https://github.com/TimSchoenle/netcup-offer-bot/issues/761)) ([1d09e59](https://github.com/TimSchoenle/netcup-offer-bot/commit/1d09e592b66da7e1142ba8b1ef08cf8d677ec90d))
+* **deps:** update tokio-tracing monorepo ([#782](https://github.com/TimSchoenle/netcup-offer-bot/issues/782)) ([df5f02d](https://github.com/TimSchoenle/netcup-offer-bot/commit/df5f02d44f3a8c24ffc1ba5041f6de39af3b3f6f))
+
 ## [3.3.12](https://github.com/TimSchoenle/netcup-offer-bot/compare/v3.3.11...v3.3.12) (2026-12-15)
 
 
