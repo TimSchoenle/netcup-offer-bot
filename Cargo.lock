@@ -2131,8 +2131,8 @@ dependencies = [
 
 [[package]]
 name = "terrace-config"
-version = "0.20.2"
-source = "git+https://github.com/TimSchoenle/terrace-config?tag=v0.20.2#df5780246ca40eede85ceda56a5f7424b92c5a4a"
+version = "0.20.3"
+source = "git+https://github.com/TimSchoenle/terrace-config?tag=v0.20.3#0be0b15738f335926d3166dbf0d53139478cf633"
 dependencies = [
  "figment",
  "regex",
