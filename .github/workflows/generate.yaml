@@ -8,7 +8,7 @@ name: Generate
 #
 # Both generators run the pull request's code, so they hold no secret and no write permission and
 # hand on only a patch. The reverse gates stay in build.yaml and the docs workflow, which run on
-# every event and therefore also cover the default branch and forks.
+# every event but a release-please pull request and therefore also cover the default branch and forks.
 #
 # No `paths` filter: the Generated Files check has to report on every pull request to be required.
 
@@ -28,6 +28,11 @@ jobs:
   # job runs code the pull request chose: it holds no secret and hands on only a patch.
   fmt:
     name: Rust Format
+    # Skipped on the release App's release-please pull requests: they change no Rust source.
+    if: >-
+      !(startsWith(github.head_ref, 'release-please--')
+      && github.event.pull_request.head.repo.full_name == github.repository
+      && github.event.pull_request.user.id == 248313786)
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
