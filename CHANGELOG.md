@@ -1,5 +1,18 @@
 # Changelog
 
+## [3.3.14](https://github.com/TimSchoenle/netcup-offer-bot/compare/v3.3.13...v3.3.14) (2027-01-02)
+
+
+### Dependencies
+
+* **deps:** lock file maintenance ([#801](https://github.com/TimSchoenle/netcup-offer-bot/issues/801)) ([f0696f6](https://github.com/TimSchoenle/netcup-offer-bot/commit/f0696f60387c034a8f40575fde17d639258c2043))
+* **deps:** update rust crate reqwest to v0.13.6 ([#808](https://github.com/TimSchoenle/netcup-offer-bot/issues/808)) ([03a368e](https://github.com/TimSchoenle/netcup-offer-bot/commit/03a368ea5f833d670f5d1913be5fa97a684ce862))
+* **deps:** update rust crate terrace-config to v0.20.2 ([#798](https://github.com/TimSchoenle/netcup-offer-bot/issues/798)) ([aa493f6](https://github.com/TimSchoenle/netcup-offer-bot/commit/aa493f6f48a0eccd22a40dee3144048afb87654c))
+* **deps:** update rust crate terrace-config to v0.20.3 ([#809](https://github.com/TimSchoenle/netcup-offer-bot/issues/809)) ([75c60f2](https://github.com/TimSchoenle/netcup-offer-bot/commit/75c60f210c897f967bab1895db8d11a841fdfb9e))
+* **deps:** update rust crate thiserror to v2.0.24 ([#799](https://github.com/TimSchoenle/netcup-offer-bot/issues/799)) ([8bc4a8a](https://github.com/TimSchoenle/netcup-offer-bot/commit/8bc4a8a0d2b04e8133363c4ea36df7f8032c3604))
+* **deps:** update rust crate thiserror to v2.0.27 ([#807](https://github.com/TimSchoenle/netcup-offer-bot/issues/807)) ([c571735](https://github.com/TimSchoenle/netcup-offer-bot/commit/c57173536ee52bc00c70cda1c6870ec6e08abfdc))
+* **deps:** update rust to v1.101.0 ([#797](https://github.com/TimSchoenle/netcup-offer-bot/issues/797)) ([4b6de85](https://github.com/TimSchoenle/netcup-offer-bot/commit/4b6de85a0d9040f491abea8c71b1abeabda7f808))
+
 ## [3.3.13](https://github.com/TimSchoenle/netcup-offer-bot/compare/v3.3.12...v3.3.13) (2026-12-25)
 
 
